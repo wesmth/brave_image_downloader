@@ -63,4 +63,8 @@ def filtro():# Essa função verifica se o filtro de segunraça
 
 filtro()# comente esta linha para não usar essa função.
 
+miniaturas = wait.until(EC.presence_of_all_elements_located((By.CLASS_NAME,'YQ4gaf')))#Encontra as imagens a partira das miniaturas e devolve uma lista de miniaturas.  
+
+
+
 sair = input('Aperte enter para encerrar.')

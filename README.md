@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📸 Google Images Downloader (Selenium)
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
@@ -95,3 +96,7 @@ Este projeto representa um **objeto inicial de estudo em Selenium**, focado na c
 Problemas conhecidos, limitações e decisões não ideais fazem parte do processo e são **assumidas conscientemente**, pois o objetivo principal é a evolução gradual no aprendizado.
 
 ---
+=======
+# google_image_downloader
+Um script em Selenium e Python para automatizar a busca e download de imagens do Google Images - Objeto de Estudo.
+>>>>>>> 77577680cb1ca74cdcd8fd30519656229e9a058b
