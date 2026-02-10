@@ -1,0 +1,47 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ===== Ambientes virtuais =====
+venv/
+env/
+.venv/
+.ENV/
+.conda/
+
+# ===== Arquivos de ambiente =====
+.env
+.env.*
+
+# ===== Logs =====
+*.log
+
+# ===== Build / Distribuição =====
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ===== Cache de testes =====
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===== IDEs / Editores =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== Sistema =====
+.DS_Store
+Thumbs.db
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Django / Flask =====
+db.sqlite3
+instance/
